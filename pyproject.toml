@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tm-ssm-lab"
+version = "0.1.0"
+description = "Pure-Python simulation of Takenaka-Malmquist orthogonalization for diagonal SSM kernel banks"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+include = ["tm_ssm_lab*"]
